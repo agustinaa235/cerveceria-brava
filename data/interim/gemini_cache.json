@@ -1,0 +1,176 @@
+{
+ "Nos recortaron el pedido de Golden a la mitad por falta de disponibilidad en planta.": {
+  "categoria_reclamo": "Quiebre de Stock",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Excelente atención del vendedor esta semana, llegó todo perfecto.": {
+  "categoria_reclamo": "Consulta/Sin Reclamo",
+  "sentimiento": "Positivo",
+  "urgencia": "Baja",
+  "venta_afectada": "No"
+ },
+ "Sabor metálico muy fuerte en los últimos dos barriles de Honey que nos mandaron esta semana. Pésima experiencia.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Quiebre de stock total en latas de 473ml justo antes del fin de semana largo. Necesitamos saber cuándo reponen.": {
+  "categoria_reclamo": "Quiebre de Stock",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "El barril de Brava Honey vino prácticamente sin gas y con sabor raro. Tuvimos que desconectar la canilla.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "Llegaron 3 barriles de IPA golpeados y uno pinchado, perdimos todo el despacho del viernes a la noche. Urge reposición.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "El monto facturado no coincide con el remito firmado en puerta.": {
+  "categoria_reclamo": "Facturación",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Todavía estamos esperando la nota de crédito del mes pasado por los envases devueltos.": {
+  "categoria_reclamo": "Facturación",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Notamos que la fecha de vencimiento de las botellas es demasiado próxima (vence en 15 días).": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Entrega incompleta: facturaron 8 barriles y bajaron solo 6. El chofer no supo dar explicaciones.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "No nos dejaron cargar más de 10 packs de Lager Sin Alcohol por cupo limitado.": {
+  "categoria_reclamo": "Quiebre de Stock",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Otra vez el fletero dejó los barriles de 50L al sol en la vereda sin avisar. Válvula rota en dos unidades.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "El horario de entrega no se respetó, vinieron fuera de la franja de recepción de mercadería.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Nos cobraron precio de lista sin aplicar el 12% de bonificación por volumen que acordamos con el vendedor.": {
+  "categoria_reclamo": "Facturación",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Hace dos semanas que pedimos Brava Golden en lata y nos dicen que no hay stock. Estamos perdiendo ventas frente a la competencia.": {
+  "categoria_reclamo": "Quiebre de Stock",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "El pedido llegó un día después de lo acordado, por suerte teníamos stock de respaldo.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Varios clientes nos devolvieron pintas de Honey porque tiene gusto ácido/avinagrado. Creemos que es un lote malo.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "Duplicaron el cobro en el resumen de cuenta corriente, por favor revisar con administración.": {
+  "categoria_reclamo": "Facturación",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "La factura A vino con el CUIT mal cargado, necesitamos refacturación urgente para poder pagar.": {
+  "categoria_reclamo": "Facturación",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Pedido pactado para el jueves y recién apareció el sábado al mediodía. Nos dejaron sin IPA todo el finde.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "Cajas mojadas y rotas al bajar del camión, algunas botellas llegaron sin etiqueta.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Algunas latas vinieron con poco gas o mal selladas en el pack.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "La Honey de este lote está turbia y con olor extraño, imposible venderla así en el bar. Retirar urgente.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "Faltaron 2 packs de latas en el envío de hoy, necesito que lo revisen con el depósito.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "El camión de reparto llegó 4 horas tarde y sin frío. Tuvimos que rechazar la mitad del pedido de barriles.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "Sí"
+ },
+ "Todo ok con la entrega, solo consulto cuándo sale la lista de precios de diciembre.": {
+  "categoria_reclamo": "Consulta/Sin Reclamo",
+  "sentimiento": "Positivo",
+  "urgencia": "Baja",
+  "venta_afectada": "No"
+ },
+ "Un par de botellas de Porter tenían sedimento excesivo en el fondo.": {
+  "categoria_reclamo": "Calidad de Producto",
+  "sentimiento": "Negativo",
+  "urgencia": "Media",
+  "venta_afectada": "No"
+ },
+ "Barriles abollados en la descarga, el transporte no trajo zorra hidráulica y los tiraron mal. Necesitamos nota de crédito ya.": {
+  "categoria_reclamo": "Logística/Entrega",
+  "sentimiento": "Negativo",
+  "urgencia": "Alta",
+  "venta_afectada": "No"
+ },
+ "Consulta: ¿tienen disponible material POP (posavasos y vasos) para el patio?": {
+  "categoria_reclamo": "Consulta/Sin Reclamo",
+  "sentimiento": "Neutro",
+  "urgencia": "Baja",
+  "venta_afectada": "No"
+ }
+}
