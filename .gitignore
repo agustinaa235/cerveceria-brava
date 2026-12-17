@@ -1,0 +1,18 @@
+# Secretos
+.env
+.env.*
+!.env.example
+*credentials*.json
+*service-account*.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
