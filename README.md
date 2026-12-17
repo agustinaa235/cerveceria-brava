@@ -12,6 +12,14 @@ Período: septiembre a noviembre de 2026. Son 373 reclamos sobre pedidos por $29
 
 El análisis completo está en [notebooks/analisis_reclamos.ipynb](notebooks/analisis_reclamos.ipynb) y se puede leer sin ejecutar nada.
 
+## Tablero
+
+[Ver el tablero en Looker Studio](https://datastudio.google.com/reporting/37f95f4a-63ff-4c3f-91d5-4607699f8efa/page/r3jFG): una sola página para el Director Comercial, con el foco de los reclamos, el monto en riesgo por zona, canal y producto, y la acción prioritaria. Se alimenta de la vista `reclamos_tablero` de BigQuery.
+
+## Análisis complementario
+
+[Ver el análisis complementario en Google Sheets](https://docs.google.com/spreadsheets/d/1At6yWWn6H8r-OHQ_v0ikbfn4TAy6qIXLfiJ1lO7ZeSA/edit?gid=102#gid=102): las tablas de resumen en una hoja de cálculo.
+
 ## Estructura
 
 ```
@@ -29,7 +37,8 @@ El análisis completo está en [notebooks/analisis_reclamos.ipynb](notebooks/ana
 │   ├── analysis.py   Tablas de resumen
 │   ├── charts.py     Gráficos
 │   ├── pipeline.py   Proceso completo
-│   └── sheets.py     Tablero en Google Sheets
+│   ├── acceso.py     Inicio de sesión en Google
+│   └── bigquery.py   Carga en BigQuery
 └── tests/            Pruebas automáticas
 ```
 
@@ -58,33 +67,15 @@ jupyter notebook           # abre el análisis
 2. Arriba a la derecha, elegir el kernel: *Select Kernel → Python Environments → `.venv`*. También funciona con otro Python 3.11 o superior, porque la primera celda instala las librerías.
 3. Tocar *Restart* y después *Run All*.
 
-## Tablero en Google Sheets
+## Cargar en BigQuery (opcional)
 
-`python -m brava.sheets` crea una hoja para que Comercial consulte los datos sin depender de nadie. Tiene tres pestañas:
+La última sección del notebook carga los resultados en BigQuery. Sin esta configuración, ese paso se omite y el resto funciona igual.
 
-- **Resumen:** indicadores con fórmulas (`COUNTIFS`, `SUMIFS`, `AVERAGEIFS` y `QUERY`), apertura por zona y por categoría, y los 10 clientes con mayor monto.
-- **Análisis:** tabla dinámica con cantidad y monto por zona y categoría, un gráfico y seis filtros: zona, categoría, canal, producto, mes y urgencia.
-- **Datos:** el dataset final, con filtro en cada columna.
+1. Instalar [gcloud](https://cloud.google.com/sdk/docs/install) e iniciar sesión con `gcloud auth login`.
+2. Completar `GCP_PROJECT_ID` en `.env` con el identificador del proyecto.
+3. Ejecutar el notebook completo.
 
-Los filtros de Análisis no modifican el Resumen, que siempre muestra el período completo.
-
-### Configuración, una sola vez
-
-1. En [Google Cloud](https://console.cloud.google.com/apis/library), elegir un proyecto y habilitar **Google Sheets API** y **Google Drive API**.
-2. En *Google Auth Platform*, configurar la pantalla de consentimiento. Si el tipo es *Externo*, agregarse como usuario de prueba.
-3. En *Clientes*, crear uno de tipo **App de escritorio** y descargar el JSON.
-4. Guardarlo en la raíz del proyecto como `google_credentials.json`. No se versiona.
-
-### Publicar
-
-```powershell
-python -m brava.sheets               # crea la hoja, privada
-python -m brava.sheets --compartir   # además, cualquiera con el enlace puede verla
-```
-
-La primera vez se abre el navegador para iniciar sesión. Al terminar, el script muestra el enlace y el identificador de la hoja. Guardar ese identificador en `.env` como `GOOGLE_SHEET_ID` para actualizar siempre la misma hoja y conservar el enlace.
-
-Al actualizar se rehacen las tres pestañas, así que los cambios hechos a mano en ellas se pierden. Las pestañas agregadas por el equipo no se tocan.
+Quedan la tabla `reclamos`, con todo el dataset, y la vista `reclamos_tablero`, que usa Looker Studio. Si se usa más de una cuenta de Google, indicar el perfil de gcloud en `GCLOUD_PERFIL`.
 
 ## Dataset final
 
