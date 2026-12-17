@@ -1,4 +1,4 @@
-"""Agregaciones reutilizables para el notebook, Sheets y Looker Studio."""
+"""Agregaciones reutilizables para el notebook y el tablero."""
 from __future__ import annotations
 
 import pandas as pd
